@@ -1,0 +1,20 @@
+# Dependency directory (Never commit this)
+node_modules/
+
+# Environment variables (Contains secrets like API keys)
+.env
+.env.local
+.env.development.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Build directories (If using TypeScript/Build tools)
+dist/
+build/
+
+# IDE and system files
+.DS_Store
+.vscode/
